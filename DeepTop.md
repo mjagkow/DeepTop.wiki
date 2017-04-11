@@ -4,7 +4,7 @@
 # Required packages
 You may _(will)_ require latest Python 3 and gcc/g++ and following python packages:
 
-1. TensorFlow version 1.0 or higher
+1. TensorFlow version 1.0 or higher compiled with full available vectorization support (SSE4, AVX2, FMA)
 2. numpy
 3. pandas
 4. keras
