@@ -2,5 +2,14 @@
 
 
 # Required packages
-0. python 3 and gcc version 5 or higher
+You may _(will)_ require latest Python 3 and gcc/g++ and following python packages:
+
 1. TensorFlow version 1.0 or higher
+2. numpy
+3. pandas
+4. keras
+5. theano (optional)
+6. lasagne (optional)
+7. sklearn
+8. matplotlib and/or seaborn (optional)
+9. jupyter (optional)
